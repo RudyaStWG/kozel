@@ -1,0 +1,3 @@
+C:/Users/nikita/Desktop/kozel/build/CMakeFiles/MyCardGame.dir
+C:/Users/nikita/Desktop/kozel/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/nikita/Desktop/kozel/build/CMakeFiles/ZERO_CHECK.dir
